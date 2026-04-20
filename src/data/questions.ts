@@ -39,9 +39,9 @@ export const questions: Question[] = [
     title: '以下哪個最符合你現在的投資狀態？',
     dimension: 'openness',
     options: [
-      { label: '我做我熟悉的投資就好', value: 'low' },
-      { label: '偶爾聽聽新東西，不一定會跟', value: 'mid' },
-      { label: '有新題材一定要研究看看', value: 'high' },
+      { label: '沒投資過', value: 'low' },
+      { label: '有投資但不穩定', value: 'mid' },
+      { label: '已經有配置想優化', value: 'high' },
     ],
   },
 ];
